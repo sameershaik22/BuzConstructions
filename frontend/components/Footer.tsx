@@ -21,7 +21,6 @@ const quickLinks = [
   { name: 'Free Estimate', href: '/estimate' },
   { name: 'FAQ', href: '/faq' },
   { name: 'Safety & Quality', href: '/safety-quality' },
-  { name: 'Careers', href: '/careers' },
   { name: 'Blog', href: '/blog' },
   { name: 'Contact Us', href: '/contact' },
 ]

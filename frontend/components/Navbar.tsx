@@ -20,7 +20,6 @@ const navLinks = [
   { name: 'Areas', href: '/service-areas' },
   { name: 'FAQ', href: '/faq' },
   { name: 'Blog', href: '/blog' },
-  { name: 'Careers', href: '/careers' },
   { name: 'Contact', href: '/contact' },
 ]
 
