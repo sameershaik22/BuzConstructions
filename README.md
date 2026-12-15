@@ -72,4 +72,6 @@ The frontend and backend are separate services and should be deployed with their
 
 ## Repository hygiene
 
-This repository currently contains generated Python cache files, a local database file, a downloaded executable, and an environment file. Review these before distributing or deploying the repository. Rotate any real credentials that may have been committed. This documentation change does not remove or alter those files.
+Local environment files, SQLite databases, Python caches, virtual environments, uploaded files, and downloaded executables are excluded through the root `.gitignore`. Keep real credentials in deployment environment settings or an untracked local `.env` file. Use placeholder-only examples when documenting required variables.
+
+The previously tracked environment file and local database have been removed from the current branch. If the environment file contained real credentials, revoke or rotate them; deleting a file from the latest commit does not invalidate credentials or erase older Git history.
