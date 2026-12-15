@@ -1,0 +1,27 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and uploads
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+storage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+venv*/
+.pytest_cache/
+
+# Downloaded tools and generated binaries
+yt-dlp.exe
+*.exe
+
+# Local tooling
+.vscode/
+.DS_Store
